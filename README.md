@@ -77,6 +77,3 @@ The reference run used Go 1.24.11 and CPython 3.12.16 on Linux amd64. The race d
 4. Trace the [patch verifier](patch/patch.go) before looking at its [file creation policy](cmd/deltapatch/main.go).
 5. Reproduce the counterexample in [the study](docs/methods.md), then change the generator and record a new result.
 
-## Attribution
-
-This AI-generated project uses CPython v3.10.14 as a pinned reference. See [NOTICE](NOTICE), the [upstream license](reference/LICENSE) and [provenance notes](docs/reproduce.md). The data are generated. This is an engineering study, without claims of peer review, thesis authorship or production deployment.
