@@ -1,0 +1,9 @@
+DeltaLab contains a Go translation and extensions of CPython v3.10.14
+Tools/scripts/diff.py and parts of Lib/difflib.py, including the static
+HTML shell in render/shell.txt. CPython licensing and attribution appear
+in reference/LICENSE and are retained with this distribution.
+
+The translation replaces the Python command parser, matching data structures,
+text formatting and HTML alignment with Go code. It adds independent edit
+distance algorithms, reversible patches and an empirical validation suite.
+It is an independent AI-assisted project with no upstream endorsement.
