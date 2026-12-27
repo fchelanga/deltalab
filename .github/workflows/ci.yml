@@ -1,0 +1,34 @@
+name: Differential and numerical validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.x'
+          cache: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - run: test -z "$(gofmt -l cmd matcher internal patch render)"
+      - run: make check
+      - run: make race
+      - run: make fuzz
+      - run: ./bin/delta-study -workers 1 -out bin/serial && cmp evidence/sweep.csv bin/serial/sweep.csv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.runner }}
+          path: |
+            evidence/compatibility.json
+            evidence/exhaustive.csv
+            evidence/sweep.csv

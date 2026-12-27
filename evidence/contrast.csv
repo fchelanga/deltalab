@@ -1,0 +1,6 @@
+family,pairs,mean_change_in_excess,p025,p975
+sparse,32,342.5,335.1875,348.9375
+wide,32,16.3125,11.25,22.375
+rotation,32,398,398,398
+prefix,32,398,398,398
+periodic,1,398,,

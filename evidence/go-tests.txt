@@ -1,0 +1,7 @@
+ok  	github.com/neliusmaina1905/deltalab/cmd/delta-study	1.056s	coverage: 59.8% of statements
+ok  	github.com/neliusmaina1905/deltalab/cmd/deltapatch	1.077s	coverage: 70.4% of statements
+	github.com/neliusmaina1905/deltalab/cmd/pydiff		coverage: 0.0% of statements
+ok  	github.com/neliusmaina1905/deltalab/internal/cli	1.062s	coverage: 84.1% of statements
+ok  	github.com/neliusmaina1905/deltalab/matcher	2.840s	coverage: 97.7% of statements
+ok  	github.com/neliusmaina1905/deltalab/patch	1.029s	coverage: 89.2% of statements
+ok  	github.com/neliusmaina1905/deltalab/render	1.052s	coverage: 96.8% of statements

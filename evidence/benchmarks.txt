@@ -1,0 +1,42 @@
+goos: linux
+goarch: amd64
+pkg: github.com/neliusmaina1905/deltalab/matcher
+cpu: AMD EPYC 9V74 80-Core Processor                
+BenchmarkEngines/auto-199-4         	     894	    135280 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/auto-199-4         	     914	    122293 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/auto-199-4         	    1058	    216367 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/plain-199-4        	    1063	    172774 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/plain-199-4        	     841	    145780 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/plain-199-4        	    1039	    149725 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/exact-199-4        	     876	    160756 ns/op	   15848 B/op	      11 allocs/op
+BenchmarkEngines/exact-199-4        	     928	    146920 ns/op	   15848 B/op	      11 allocs/op
+BenchmarkEngines/exact-199-4        	     714	    147617 ns/op	   15848 B/op	      11 allocs/op
+BenchmarkEngines/frontier-199-4     	  453897	       249.5 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/frontier-199-4     	  470971	       231.1 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/frontier-199-4     	  649604	       468.2 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/auto-200-4         	    8350	     14198 ns/op	    7680 B/op	      12 allocs/op
+BenchmarkEngines/auto-200-4         	   10000	     14203 ns/op	    7680 B/op	      12 allocs/op
+BenchmarkEngines/auto-200-4         	    8977	     12276 ns/op	    7680 B/op	      12 allocs/op
+BenchmarkEngines/plain-200-4        	     978	    141096 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/plain-200-4        	     831	    154024 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/plain-200-4        	     897	    138638 ns/op	    7728 B/op	      14 allocs/op
+BenchmarkEngines/exact-200-4        	     908	    142740 ns/op	   15848 B/op	      11 allocs/op
+BenchmarkEngines/exact-200-4        	     742	    141115 ns/op	   15848 B/op	      11 allocs/op
+BenchmarkEngines/exact-200-4        	     792	    146174 ns/op	   15848 B/op	      11 allocs/op
+BenchmarkEngines/frontier-200-4     	  593448	       268.6 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/frontier-200-4     	  439953	       229.7 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/frontier-200-4     	  506116	       279.5 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/auto-500-4         	    1999	     73346 ns/op	   16384 B/op	      13 allocs/op
+BenchmarkEngines/auto-500-4         	    5738	     28808 ns/op	   16384 B/op	      13 allocs/op
+BenchmarkEngines/auto-500-4         	    5053	     30280 ns/op	   16384 B/op	      13 allocs/op
+BenchmarkEngines/plain-500-4        	     199	    615814 ns/op	   16432 B/op	      15 allocs/op
+BenchmarkEngines/plain-500-4        	     174	    922271 ns/op	   16432 B/op	      15 allocs/op
+BenchmarkEngines/plain-500-4        	     160	    721634 ns/op	   16432 B/op	      15 allocs/op
+BenchmarkEngines/exact-500-4        	     120	    986170 ns/op	   32744 B/op	      12 allocs/op
+BenchmarkEngines/exact-500-4        	     120	   1085943 ns/op	   32744 B/op	      12 allocs/op
+BenchmarkEngines/exact-500-4        	     100	   1374320 ns/op	   32744 B/op	      12 allocs/op
+BenchmarkEngines/frontier-500-4     	  158305	       822.9 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/frontier-500-4     	   62758	      2879 ns/op	      64 B/op	       1 allocs/op
+BenchmarkEngines/frontier-500-4     	  211620	      1054 ns/op	      64 B/op	       1 allocs/op
+PASS
+ok  	github.com/neliusmaina1905/deltalab/matcher	6.743s

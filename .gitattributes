@@ -1,0 +1,4 @@
+* text=auto eol=lf
+reference/** linguist-vendored
+evidence/** linguist-generated
+render/shell.txt -text

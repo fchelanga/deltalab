@@ -1,0 +1,15 @@
+usage: diff.py [-h] [-c] [-u] [-m] [-n] [-l LINES] fromfile tofile
+
+positional arguments:
+  fromfile
+  tofile
+
+options:
+  -h, --help            show this help message and exit
+  -c                    Produce a context format diff (default)
+  -u                    Produce a unified format diff
+  -m                    Produce HTML side by side diff (can use -c and -l in
+                        conjunction)
+  -n                    Produce a ndiff format diff
+  -l LINES, --lines LINES
+                        Set number of context lines (default 3)
